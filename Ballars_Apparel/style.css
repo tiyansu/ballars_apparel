@@ -523,6 +523,123 @@ main {
   text-align: center;
 }
 
+/* ---------- Auth forms & messages ---------- */
+.form-msg {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-msg.error {
+  background: #fdecec;
+  color: #a61d24;
+  border: 1px solid #f5c2c7;
+}
+
+.form-msg.success {
+  background: #edf7ed;
+  color: #1e6b34;
+  border: 1px solid #b7dfb9;
+}
+
+.auth-switch {
+  margin-top: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.auth-switch a {
+  color: var(--gold-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Admin dashboard ---------- */
+.admin {
+  width: calc(100% - 2rem);
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 2.25rem;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.admin h2 {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-size: 2rem;
+  font-weight: 800;
+  border-bottom: 3px solid var(--gold);
+}
+
+.admin-welcome {
+  margin-bottom: 1.75rem;
+  color: var(--muted);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.25rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.25rem;
+  background: var(--bg);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+}
+
+.stat-number {
+  font-family: var(--font-head);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.admin-title {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.btn-sm {
+  padding: 0.35rem 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-sm:hover {
+  background: var(--gold-light);
+}
+
 /* ---------- Footer (all pages, centered) ---------- */
 footer {
   padding: 1.25rem;
