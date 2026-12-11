@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - Balar's Apparel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <header>
+    <h1>Welcome to Balar's Apparel</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="cart.html">Cart</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="contactus.html">Contact Us</a>
+      <a href="login.html" id="auth-link">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="admin">
+      <h2>Admin Dashboard</h2>
+      <p class="admin-welcome">Signed in as <strong id="admin-name">Admin</strong></p>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-number" id="stat-users">0</span>
+          <span class="stat-label">Users</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="stat-orders">0</span>
+          <span class="stat-label">Orders</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="stat-revenue">&#8369;0.00</span>
+          <span class="stat-label">Revenue</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="stat-messages">0</span>
+          <span class="stat-label">Messages</span>
+        </div>
+      </div>
+
+      <h3 class="admin-title">Users</h3>
+      <div class="table-responsive">
+        <table class="carttable">
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th><th></th></tr>
+          </thead>
+          <tbody id="admin-users"></tbody>
+        </table>
+      </div>
+
+      <h3 class="admin-title">Orders</h3>
+      <div class="table-responsive">
+        <table class="carttable">
+          <thead>
+            <tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Date</th><th></th></tr>
+          </thead>
+          <tbody id="admin-orders"></tbody>
+        </table>
+      </div>
+
+      <h3 class="admin-title">Messages</h3>
+      <div class="table-responsive">
+        <table class="carttable">
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Message</th><th>Date</th><th></th></tr>
+          </thead>
+          <tbody id="admin-messages"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Balar's Apparel. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
